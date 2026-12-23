@@ -1,1 +1,4 @@
 /.claude
+# Datos personales de la app: marcadores, conversaciones y registros
+unified-app/data/
+unified-app/public/bookmark/bookmarks_*.html
